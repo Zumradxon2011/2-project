@@ -1,0 +1,36 @@
+.tt_box{
+    background-color: aqua;
+    text-align: center;
+    color: white;
+    font-family: Inter;
+}
+.ss{
+    font-family: Inter;
+}
+body{
+    background-color: brown;
+}
+.dd{
+    background-color: white;
+    width: 400px;
+    height: 350px;
+    text-align: center;
+    border-radius: 10px;
+    border: 1px solid black;
+    margin-top: 20px;
+}
+.hh{
+    background-color: black;
+    color: white;
+    padding: 10px;
+    border-radius: 20px;
+    text-align: center;
+    width: 109px;
+    margin-left: 135px;
+}
+.kk{
+    margin-top: 30px;
+}
+.ll{
+    color: gray;
+}
